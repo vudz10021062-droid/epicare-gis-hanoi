@@ -1,0 +1,24 @@
+{
+  "updated_at": "2026-12-17 10:22:39",
+  "source": "OpenStreetMap (Overpass API)",
+  "zone": "core",
+  "bbox_wgs84": [
+    20.998,
+    105.802,
+    21.036,
+    105.862
+  ],
+  "crs": "EPSG:32648",
+  "gpkg_size_mb": 9.89,
+  "invalid_geom_fixed": 0,
+  "layers": {
+    "roads": 10483,
+    "urban_blocks": 1404,
+    "healthcare_pts": 180,
+    "hospitals_only": 52,
+    "clinics_only": 37,
+    "pharmacies_only": 86,
+    "buildings": 27313
+  },
+  "total_features": 39380
+}

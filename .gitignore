@@ -1,0 +1,14 @@
+# Bỏ qua bộ cài QGIS Desktop nằm trong thư mục dự án (rất nặng)
+QGIS 3.44.16/
+
+# Bỏ qua môi trường ảo Python và file cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Bỏ qua file tạm của Word và hệ thống
+~$*.docx
+*.tmp
+
+# (Tùy chọn) Xóa dấu # ở dòng dưới nếu KHÔNG muốn đẩy file báo cáo Word lên GitHub Public
+# duan.docx
